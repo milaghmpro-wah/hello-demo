@@ -1,6 +1,6 @@
 # hello-demo
 
-A simple Python utilitty for greeting users.
+A simple Python utility for greeting users.
 
 ## Usage
 
@@ -12,7 +12,7 @@ greet("Alice")  # Hello, Alice!
 
 ## Installation
 
-No dependancies required. Just clone and run.
+No dependencies required. Just clone and run.
 
 ```bash
 git clone https://github.com/milaghmpro-wah/hello-demo.git
